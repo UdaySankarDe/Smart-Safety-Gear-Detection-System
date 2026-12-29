@@ -53,7 +53,7 @@ index.html
     </main>
     <footer>
         <div class="footer-content">
-            <p>&copy; 2025 SafeWork Team. All rights reserved.</p>
+            <p>&copy; 2026 SafeWork Team. All rights reserved.</p>
             <ul class="footer-links">
                 <li><a href="/about">About</a></li>
                 <li><a href="/report">Contact</a></li>
@@ -260,7 +260,7 @@ report.html
         </section>
     </main>
     <footer>
-        <p>&copy; 2025 SafeWork Team. All rights reserved.</p>
+        <p>&copy; 2026 SafeWork Team. All rights reserved.</p>
     </footer>
 
     <script>
@@ -327,7 +327,7 @@ about.html
         </section>
     </main>
     <footer>
-        <p>&copy; 2025 SafeWork Team. All rights reserved.</p>
+        <p>&copy; 2026 SafeWork Team. All rights reserved.</p>
     </footer>
 </body>
 </html>
